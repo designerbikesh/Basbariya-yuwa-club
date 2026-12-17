@@ -1,0 +1,18 @@
+BASBARIYA YUWA CLUB - PHOTO GUIDE
+
+Add your own photos in images/ using these exact names:
+club-logo.svg - temporary emblem used in header/footer (replace with your official club logo and update HTML path if needed).
+president.jpg - President photo on Members page.
+member-01.jpg to member-06.jpg - general member photos.
+moments-01.jpg to moments-03.jpg - Home page Moments slider photos.
+gallery-01.jpg to gallery-06.jpg - Gallery page photos.
+
+Change sample General Member 01-06 names in members.html to the real, verified names. The member cards use a neutral placeholder until you add photos.
+
+GALLERY SPORT PHOTO FILES:
+- kabaddi-01.jpg, kabaddi-02.jpg, kabaddi-03.jpg : Kabaddi Competition photos
+- football-01.jpg, football-02.jpg, football-03.jpg : Football photos
+The Gallery page displays Kabaddi Competition first, followed by its photos, then Football and its photos. Replace these image files with your own photographs.
+
+HOMEPAGE MEMBERSHIP REGISTRATION:
+The Register as a Member action and Membership Registration form are restored. The form currently shows a notice only; it is not connected to Firebase or another database, so submissions are not saved or sent.
